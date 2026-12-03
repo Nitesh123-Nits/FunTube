@@ -1,0 +1,14 @@
+{
+  "appId": "io.github.nitesh123nits.funtube",
+  "appName": "FunTube",
+  "webDir": "www",
+  "backgroundColor": "#fff7e8",
+  "server": {
+    "url": "https://nitesh123-nits.github.io/FunTube/",
+    "errorPath": "offline.html",
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

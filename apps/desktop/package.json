@@ -1,0 +1,73 @@
+{
+  "name": "funtube-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FunTube for Windows, macOS and Linux",
+  "author": {
+    "name": "Nitesh Kumar Sah",
+    "email": "sahnitesh54@gmail.com"
+  },
+  "main": "main.js",
+  "devDependencies": {
+    "electron": "^45.6.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "io.github.nitesh123nits.funtube",
+    "productName": "FunTube",
+    "artifactName": "FunTube-${version}.${ext}",
+    "files": [
+      "main.js",
+      "app-config.json",
+      "offline.html",
+      "icon.png"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "publish": null,
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "icon.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "FunTube",
+      "artifactName": "FunTube-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "FunTube-Portable-${version}.${ext}"
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ],
+      "icon": "icon.png",
+      "category": "public.app-category.entertainment",
+      "artifactName": "FunTube-${version}-mac-${arch}.${ext}"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "icon": "icon.png",
+      "category": "AudioVideo",
+      "maintainer": "Nitesh Kumar Sah <sahnitesh54@gmail.com>",
+      "artifactName": "FunTube-${version}-linux-${arch}.${ext}"
+    }
+  },
+  "homepage": "https://github.com/Nitesh123-Nits/FunTube"
+}
